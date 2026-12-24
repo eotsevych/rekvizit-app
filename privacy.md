@@ -5,7 +5,7 @@ title: Privacy policy
 
 # Privacy policy
 
-Rekvizit for iPhone. In effect from 24 December 2026.
+Rekvizit for iPhone. In effect from 24 December 2026, second version. What changed is at the end.
 
 Rekvizit is made by Evgeniy Otsevich, who is responsible for the data described here. Contact: [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com).
 
@@ -21,7 +21,7 @@ Removing the app removes its history.
 ## What our server gets
 
 - **When you open the app:** a random profile ID and signed codes from Apple which show that the request comes from the real app, and whether this iPhone has already had its free checks. The profile ID holds your checks. It has no name or email in it, and iCloud Keychain syncs it to your other devices.
-- **When you check a seller:** the seller's name, tax code and website address. This happens when you ask for a check. If you turn on "Check the business right away", it happens for every message you add. The message itself, the IBAN and the amount are not sent.
+- **When you check a seller:** the seller's name, tax code and website address, and a hash of the seller's IBAN. A hash is a code calculated from the IBAN: the same IBAN always gives the same code. This happens when you ask for a check. If you turn on "Check the business right away", it happens for every message you add. The message itself, the IBAN and the amount are not sent.
 - **When you buy checks:** Apple's receipt for the purchase. Apple takes the payment, and we never see your card.
 - **Your internet address**, as with any internet connection. The server uses it in memory to stop floods of requests, and does not save it.
 
@@ -31,8 +31,11 @@ Removing the app removes its history.
 |---|---|
 | Profile ID, purchases, free checks, and the times when checks were used | Until you ask us to delete them |
 | Which sellers a profile checked, so that a repeat check is free | Up to 31 days |
+| Account history: which account a seller gives, how many checks had it (free repeat checks don't count), and the dates of the first and the last one. The tax code and the IBAN's hash are stored only as codes made with a secret key, and without your profile ID | Until nobody has checked that seller with that account for a year |
 | The app's public key, which proves that requests are genuine | Until you ask us to delete it |
-| Daily backups, without the list of sellers | 14 days |
+| Daily backups, with the account history but without the list of sellers a profile checked | 14 days |
+
+The account history lets a report say whether other buyers got the same account from this seller or a different one. It never says who they were.
 
 We use this only to run the app. We don't sell it or use it for advertising.
 
@@ -49,23 +52,28 @@ We use this only to run the app. We don't sell it or use it for advertising.
 
 Reports are built from Ukrainian open data: the business register, debtors, courts, sanctions, wanted persons and others. If something about you is wrong, the register that published it has to correct it. You can also write to us.
 
+A report can also say that other buyers got a different account from you. If that is because you changed your account, write to us.
+
 ## Your choices
 
 - Delete one clip or all history in the app.
 - Don't use the seller check: the rest of the app works without it.
-- To get a copy of the data tied to your profile, or to delete it, write to [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com) with your profile ID from the app's Settings. Deleting it also deletes the checks you have left. Data in backups disappears within 14 days.
+- To get a copy of the data tied to your profile, or to delete it, write to [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com) with your profile ID from the app's Settings. Deleting it also deletes the checks you have left. Data in backups disappears within 14 days. The account history is stored without your profile ID, so deleting your profile's data doesn't change it.
 
 You can also complain to the data protection authority in your country.
 
 ## Changes
 
-A new version will be published on this page with a new date.
+A new version will be published on this page with its date.
+
+- **24 December 2026, second version:** the app sends a hash of the seller's IBAN, and the server keeps the account history.
+- **24 December 2026:** the first version.
 
 ---
 
 # Політика приватності
 
-Rekvizit для iPhone. Діє з 24 грудня 2026 року.
+Rekvizit для iPhone. Діє з 24 грудня 2026 року, друга версія. Що змінилося, написано в кінці.
 
 Rekvizit розробляє Evgeniy Otsevich, відповідальний за описані тут дані. Контакт: [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com).
 
@@ -81,7 +89,7 @@ Rekvizit розробляє Evgeniy Otsevich, відповідальний за 
 ## Що отримує наш сервер
 
 - **Коли ви відкриваєте застосунок:** випадковий ідентифікатор профілю та підписані коди від Apple. Вони показують, що запит надіслав справжній застосунок і чи використав цей iPhone безкоштовні перевірки. На ідентифікаторі профілю обліковуються ваші перевірки. У ньому немає імені чи пошти, а «Зв'язка ключів iCloud» синхронізує його з іншими вашими пристроями.
-- **Коли ви перевіряєте продавця:** ім'я, податковий код і адресу сайту продавця. Це відбувається, коли ви запускаєте перевірку. Якщо ввімкнути автоматичну перевірку бізнесу, це відбувається для кожного доданого повідомлення. Саме повідомлення, IBAN і сума не надсилаються.
+- **Коли ви перевіряєте продавця:** ім'я, податковий код і адресу сайту продавця, а також хеш його IBAN. Хеш — це код, обчислений з IBAN: той самий IBAN завжди дає той самий код. Це відбувається, коли ви запускаєте перевірку. Якщо ввімкнути автоматичну перевірку бізнесу, це відбувається для кожного доданого повідомлення. Саме повідомлення, IBAN і сума не надсилаються.
 - **Коли ви купуєте перевірки:** підтвердження покупки від Apple. Оплату приймає Apple, і ми ніколи не бачимо вашу картку.
 - **Вашу інтернет-адресу**, як за будь-якого з'єднання. Сервер тримає її лише в пам'яті, щоб зупиняти надмірну кількість запитів, і не зберігає.
 
@@ -91,8 +99,11 @@ Rekvizit розробляє Evgeniy Otsevich, відповідальний за 
 |---|---|
 | Ідентифікатор профілю, покупки, безкоштовні перевірки та час використання перевірок | Доки ви не попросите видалити |
 | Яких продавців перевіряв профіль, щоб повторна перевірка була безкоштовною | До 31 дня |
+| Історія рахунків: який рахунок дає продавець, у скількох перевірках він був (безкоштовні повторні не рахуються) і дати першої та останньої з них. Податковий код і хеш IBAN зберігаються лише як коди, створені із секретним ключем, і без ідентифікатора вашого профілю | Доки цього продавця з цим рахунком не перевіряли протягом року |
 | Публічний ключ застосунку, який підтверджує справжність запитів | Доки ви не попросите видалити |
-| Щоденні резервні копії, без списку продавців | 14 днів |
+| Щоденні резервні копії: з історією рахунків, але без списку продавців, яких перевіряв профіль | 14 днів |
+
+Завдяки історії рахунків звіт може показати, чи інші покупці отримували від цього продавця той самий рахунок, чи інший. Хто ці покупці, він не показує.
 
 Ми використовуємо це лише для роботи застосунку. Ми не продаємо ці дані й не використовуємо їх для реклами.
 
@@ -109,14 +120,19 @@ Rekvizit розробляє Evgeniy Otsevich, відповідальний за 
 
 Звіти побудовані на відкритих даних України: ЄДР, боржники, суди, санкції, розшук та інші. Якщо дані про вас неправильні, їх має виправити реєстр, який їх опублікував. Ви також можете написати нам.
 
+Звіт також може показати, що інші покупці отримували від вас інший рахунок. Якщо ви просто змінили рахунок, напишіть нам.
+
 ## Ваш вибір
 
 - Видаліть один запис або всю історію в застосунку.
 - Не користуйтеся перевіркою продавця: решта застосунку працює без неї.
-- Щоб отримати копію даних вашого профілю або видалити їх, напишіть на [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com) і вкажіть ідентифікатор профілю з налаштувань застосунку. Разом із ними видаляться й невикористані перевірки. З резервних копій дані зникнуть протягом 14 днів.
+- Щоб отримати копію даних вашого профілю або видалити їх, напишіть на [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com) і вкажіть ідентифікатор профілю з налаштувань застосунку. Разом із ними видаляться й невикористані перевірки. З резервних копій дані зникнуть протягом 14 днів. Історія рахунків зберігається без ідентифікатора профілю, тому видалення даних профілю її не змінює.
 
 Ви також можете поскаржитися до органу із захисту персональних даних у вашій країні.
 
 ## Зміни
 
-Нова версія з'явиться на цій сторінці з новою датою.
+Нова версія з'явиться на цій сторінці зі своєю датою.
+
+- **24 грудня 2026 року, друга версія:** застосунок надсилає хеш IBAN продавця, а сервер зберігає історію рахунків.
+- **24 грудня 2026 року:** перша версія.
