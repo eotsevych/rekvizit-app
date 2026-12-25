@@ -5,15 +5,15 @@ title: Privacy policy
 
 # Privacy policy
 
-Rekvizit for iPhone. In effect from 24 December 2026, second version. What changed is at the end.
+Rekvizit for iPhone. In effect from 25 December 2026, third version. What changed is at the end.
 
 Rekvizit is made by Evgeniy Otsevich, who is responsible for the data described here. Contact: [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com).
 
-**In short:** your messages and history stay on your iPhone. There are no ads, no tracking and no sign-up. Our server gets what it needs to check a seller and to count your checks.
+**In short:** your messages, PDF files and history stay on your iPhone. There are no ads, no tracking and no sign-up. Our server gets what it needs to check a seller and to count your checks.
 
 ## What stays on your iPhone
 
-- The messages you paste or share, the fields made from them, and your history. They are not included in backups. Messages are split on the iPhone.
+- The messages you paste or share, the text of the PDF files you choose or share, the fields made from them, and your history. They are not included in backups. Messages and PDF files are split on the iPhone, and the app doesn't keep the file itself.
 - The checks of the IBAN, the bank and the tax code's digits.
 
 Removing the app removes its history.
@@ -21,7 +21,7 @@ Removing the app removes its history.
 ## What our server gets
 
 - **When you open the app:** a random profile ID and signed codes from Apple which show that the request comes from the real app, and whether this iPhone has already had its free checks. The profile ID holds your checks. It has no name or email in it, and iCloud Keychain syncs it to your other devices.
-- **When you check a seller:** the seller's name, tax code and website address, and a hash of the seller's IBAN. A hash is a code calculated from the IBAN: the same IBAN always gives the same code. This happens when you ask for a check. If you turn on "Check the business right away", it happens for every message you add. The message itself, the IBAN and the amount are not sent.
+- **When you check a seller:** the seller's name, tax code and website address, and a hash of the seller's IBAN. A hash is a code calculated from the IBAN: the same IBAN always gives the same code. This happens when you ask for a check. If you turn on "Check the business right away", it happens for every message or PDF file you add. The message or file itself, the IBAN and the amount are not sent.
 - **When you buy checks:** Apple's receipt for the purchase. Apple takes the payment, and we never see your card.
 - **Your internet address**, as with any internet connection. The server uses it in memory to stop floods of requests, and does not save it.
 
@@ -66,6 +66,7 @@ You can also complain to the data protection authority in your country.
 
 A new version will be published on this page with its date.
 
+- **25 December 2026, third version:** the app also reads PDF files. It does this on the iPhone, as with messages.
 - **24 December 2026, second version:** the app sends a hash of the seller's IBAN, and the server keeps the account history.
 - **24 December 2026:** the first version.
 
@@ -73,15 +74,15 @@ A new version will be published on this page with its date.
 
 # Політика приватності
 
-Rekvizit для iPhone. Діє з 24 грудня 2026 року, друга версія. Що змінилося, написано в кінці.
+Rekvizit для iPhone. Діє з 25 грудня 2026 року, третя версія. Що змінилося, написано в кінці.
 
 Rekvizit розробляє Evgeniy Otsevich, відповідальний за описані тут дані. Контакт: [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com).
 
-**Коротко:** повідомлення та історія залишаються на вашому iPhone. Немає реклами, стеження й реєстрації. Наш сервер отримує те, що потрібно для перевірки продавця та обліку ваших перевірок.
+**Коротко:** повідомлення, PDF-файли та історія залишаються на вашому iPhone. Немає реклами, стеження й реєстрації. Наш сервер отримує те, що потрібно для перевірки продавця та обліку ваших перевірок.
 
 ## Що залишається на iPhone
 
-- Повідомлення, які ви вставляєте або надсилаєте в застосунок, поля з них та історія. Вони не потрапляють у резервні копії. Повідомлення розбираються на самому iPhone.
+- Повідомлення, які ви вставляєте або надсилаєте в застосунок, текст PDF-файлів, які ви вибираєте або надсилаєте в нього, поля з них та історія. Вони не потрапляють у резервні копії. Повідомлення й PDF-файли розбираються на самому iPhone, а сам файл застосунок не зберігає.
 - Перевірка IBAN, банку та цифр податкового коду.
 
 Якщо видалити застосунок, його історія теж видалиться.
@@ -89,7 +90,7 @@ Rekvizit розробляє Evgeniy Otsevich, відповідальний за 
 ## Що отримує наш сервер
 
 - **Коли ви відкриваєте застосунок:** випадковий ідентифікатор профілю та підписані коди від Apple. Вони показують, що запит надіслав справжній застосунок і чи використав цей iPhone безкоштовні перевірки. На ідентифікаторі профілю обліковуються ваші перевірки. У ньому немає імені чи пошти, а «Зв'язка ключів iCloud» синхронізує його з іншими вашими пристроями.
-- **Коли ви перевіряєте продавця:** ім'я, податковий код і адресу сайту продавця, а також хеш його IBAN. Хеш — це код, обчислений з IBAN: той самий IBAN завжди дає той самий код. Це відбувається, коли ви запускаєте перевірку. Якщо ввімкнути автоматичну перевірку бізнесу, це відбувається для кожного доданого повідомлення. Саме повідомлення, IBAN і сума не надсилаються.
+- **Коли ви перевіряєте продавця:** ім'я, податковий код і адресу сайту продавця, а також хеш його IBAN. Хеш — це код, обчислений з IBAN: той самий IBAN завжди дає той самий код. Це відбувається, коли ви запускаєте перевірку. Якщо ввімкнути автоматичну перевірку бізнесу, це відбувається для кожного доданого повідомлення чи PDF-файлу. Саме повідомлення чи файл, IBAN і сума не надсилаються.
 - **Коли ви купуєте перевірки:** підтвердження покупки від Apple. Оплату приймає Apple, і ми ніколи не бачимо вашу картку.
 - **Вашу інтернет-адресу**, як за будь-якого з'єднання. Сервер тримає її лише в пам'яті, щоб зупиняти надмірну кількість запитів, і не зберігає.
 
@@ -134,5 +135,6 @@ Rekvizit розробляє Evgeniy Otsevich, відповідальний за 
 
 Нова версія з'явиться на цій сторінці зі своєю датою.
 
+- **25 грудня 2026 року, третя версія:** застосунок читає також PDF-файли. Він робить це на самому iPhone, як і з повідомленнями.
 - **24 грудня 2026 року, друга версія:** застосунок надсилає хеш IBAN продавця, а сервер зберігає історію рахунків.
 - **24 грудня 2026 року:** перша версія.
