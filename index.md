@@ -5,7 +5,7 @@ title: Support
 
 # Rekvizit support
 
-Rekvizit is an iPhone app. It splits a seller's message or PDF invoice into payment fields, opens your Ukrainian bank app with the payment ready, and checks the seller in Ukrainian open data.
+Rekvizit is an iPhone app. It splits a seller's message or invoice (a photo, a scan or a PDF) into payment fields, opens your Ukrainian bank app with the payment ready, and checks the seller in Ukrainian open data.
 
 **Contact:** [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com)
 
@@ -22,7 +22,7 @@ A check relies on open data and is not a guarantee. Rekvizit is not a bank and i
 
 # Підтримка
 
-Rekvizit — застосунок для iPhone. Він розкладає повідомлення або PDF-рахунок продавця на платіжні поля, відкриває ваш український банк із готовим платежем і перевіряє продавця у відкритих даних України.
+Rekvizit — застосунок для iPhone. Він розкладає повідомлення або рахунок продавця (фото, скан чи PDF) на платіжні поля, відкриває ваш український банк із готовим платежем і перевіряє продавця у відкритих даних України.
 
 **Контакт:** [evgeniy.otsevich@gmail.com](mailto:evgeniy.otsevich@gmail.com)
 
